@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ffxiv-housing-fund"
+version = "1.0.0"
+description = "Local-first CLI for FFXIV players saving gil toward a house plot."
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [{name = "Asdale Dynamics, LLC"}]
+
+[project.scripts]
+housing-fund = "ffxiv_housing_fund.cli:main"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
