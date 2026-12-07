@@ -18,7 +18,7 @@ affordability — all stored in a local JSON file, nothing sent anywhere.
 - `tests/test_storage.py` — storage validation and round-trip tests
 - `tests/test_cli.py` — end-to-end CLI tests run as a subprocess
 - `pyproject.toml` — project metadata, console script `housing-fund`, pytest config
-- `README.md` — usage with copy-paste commands, credits Asdale Dynamics, LLC
+- `README.md` — warm, beginner-friendly usage with copy-paste commands and a worked example; credits Asdale Dynamics, LLC
 - `LICENSE` — MIT, Copyright (c) 2026 Asdale Dynamics, LLC
 - `idea.md` — quality-gate idea record, VERDICT: BUILD
 - `STATUS.md` — this file
@@ -55,6 +55,7 @@ Omit the filename to use `housing_fund.json` in the current directory.
 - `pytest`: 27 passed, 0 failed (money math, storage validation, end-to-end CLI flows)
 - Manual CLI smoke test: init, goal, weekly, add, price, check all run correctly and produce the expected output
 - Tested with Python 3.13.5, pytest 9.1.1
+- README example output matches actual CLI output
 
 ## Known gaps
 
